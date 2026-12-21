@@ -1,63 +1,78 @@
-# Hi, I'm Om Narawade 👋
+# Om Narawade
 
-**Field Data Scientist · Geo AI · Sports Analytics · Deep Learning**
+**Problem Solver · Strategic Thinker · Innovation Explorer**  
 Pune, Maharashtra, India
-
----
-
-### About
 
 BSc Data Science student at Savitribai Phule Pune University.
 
-I work at the intersection of field science and artificial intelligence —
-real data collection, real locations, real problems.
-Not downloaded datasets. Not simulated environments.
+I am interested in understanding complex, real-world problems and exploring how research, data, technology and people can be brought together to develop practical solutions. My work spans geospatial research, sports analytics and technology-led prototypes.
 
-Professional background in football and futsal.
+I am currently exploring the intersection of **strategy, innovation, entrepreneurship and evidence-based problem-solving**. I value asking the right questions, testing assumptions, learning from real-world evidence and improving an idea through iteration.
 
 ---
 
-### Skills
+## What I bring to a project
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-008BB9?style=flat&logo=postgresql&logoColor=white)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat&logo=qgis&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
+- **Problem framing:** breaking broad challenges into questions that can be investigated.
+- **Research and analysis:** combining datasets, observations and domain context to understand a problem.
+- **Evidence-based reasoning:** comparing findings, recognising uncertainty and avoiding unsupported conclusions.
+- **Innovation mindset:** exploring practical applications of data and technology.
+- **Collaboration and execution:** learning through team projects, sport and hands-on experimentation.
+
+These are developing capabilities demonstrated through academic and independent projects—not claims of professional management experience.
 
 ---
 
-### Projects
+## Selected Projects
 
-#### Futsal Performance Analytics
-> End-to-end analytics on 599 self-logged live match events — custom event coding system, PostgreSQL + PostGIS spatial SQL, Power BI dashboard with QGIS pass lane geometry and AI-generated match insights.
+### Raireshwar Plateau — Geospatial Research
+An independent research study combining Sentinel-2 seasonal imagery, GIS analysis, field observations and local knowledge to investigate landscape and seasonal water features. The work involved developing hypotheses, checking them against field evidence and documenting findings that remained uncertain.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-008BB9?style=flat&logo=postgresql&logoColor=white)
-![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat&logo=qgis&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+**Focus:** Strategic research · Hypothesis development · Field verification · Evidence-based reasoning · Sustainable development context
 
-🔗 [View Project](https://github.com/narawadeos13/futsal_analysis)
+[View research project and documentation](https://github.com/narawadeos13/GEO_AI_Raireshwar/tree/research-cleanup)
+
+### Futsal Performance Analytics
+An end-to-end sports analytics project using manually logged match events, PostgreSQL, PostGIS, QGIS and Power BI to examine player and team performance, spatial patterns and match events.
+
+**Focus:** Data collection design · Performance analysis · Data interpretation · Decision-support reporting
+
+[View project](https://github.com/narawadeos13/Futsal_Analysis)
+
+### Formula 1 2024 Performance Analysis
+A season-level analysis of race-wise and constructor performance using Python, Pandas and Plotly, including data reshaping, aggregation and comparative visualisation.
+
+**Focus:** Competitive analysis · Performance comparison · Data-driven insights
+
+[View project](https://github.com/narawadeos13/F1-Performance-analysis)
+
+### SatGrab — Satellite Image Downloader
+A Python utility that geocodes a place name, retrieves satellite map tiles and stitches them into a single image for geographic exploration and image-processing workflows.
+
+**Focus:** Tool development · Workflow improvement · Technology application
+
+[View project](https://github.com/narawadeos13/sat-downloader)
 
 ---
 
-#### Formula 1 2024 Performance Analysis
-> Race and constructor performance analytics across the full 2024 F1 season — wide-to-long data reshaping, aggregation and Plotly interactive visualizations.
+## Areas of Interest
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-
-🔗 [View Project](https://github.com/narawadeos13/F1-Performance-analysis)
+- Strategy and evidence-based decision-making
+- Innovation and entrepreneurship
+- Business and technology problem-solving
+- Infrastructure and regional development
+- Sustainable development and community-centred research
+- Sports performance and competitive analysis
 
 ---
 
-### Certifications
+## Technical Toolkit
+
+Python · SQL · PostgreSQL · PostGIS · Pandas · Plotly · Power BI · QGIS · Google Earth Engine · GeoPandas · OpenCV · YOLOv8 · Streamlit · Git
+
+---
+
+## Certifications
 
 | Certification | Issuer | Year |
 |---|---|---|
@@ -68,14 +83,6 @@ Professional background in football and futsal.
 
 ---
 
-### Connect
+## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/om-narawade-0a992a248)
-
-### Certifications
-- Deep Learning for Python Developers — Infosys Springboard
-- Introduction to SQL
-- Python — Kaggle
-- Pandas — Kaggle
-
----
+[LinkedIn](https://www.linkedin.com/in/om-narawade-0a992a248) · [GitHub](https://github.com/narawadeos13)
